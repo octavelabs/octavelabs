@@ -61,7 +61,7 @@ Desktop pricing pins only when the full stage fits the viewport. Scroll switches
 
 Service panels open automatically as their headings enter the reading area, retaining earlier content to prevent scroll jumps; manual toggles remain available. Process cards reveal on entry and their illustrations float gently. Reduced-motion preferences disable these effects.
 
-Featured projects share consistent image frames, copy layouts, tags, and two CTA positions. All five case studies are connected: `/breed.html`, `/logg.html`, `/sabiplay.html`, `/foureen.html`, and `/landlord.html`. Their live links point to `https://joinbreed.com`, `https://uselogg.com`, `https://sabiplay.app`, `https://foureen.com`, and `https://playlandlord.app` respectively. Landlord was previously named Naija Tycoon.
+Featured projects share consistent image frames, copy layouts, tags, and two CTA positions. All six case studies are connected: `/akuapp.html`, `/breed.html`, `/logg.html`, `/sabiplay.html`, `/foureen.html`, and `/landlord.html`. Their live links point to `https://akuapp.co`, `https://joinbreed.com`, `https://uselogg.com`, `https://sabiplay.app`, `https://foureen.com`, and `https://playlandlord.app` respectively. Landlord was previously named Naija Tycoon.
 
 Footer social links are LinkedIn (`https://www.linkedin.com/company/octavelabs/`), Instagram (`https://instagram.com/octavelabshq`) and X (`https://x.com/octavelabshq`), in that order.
 
@@ -84,6 +84,7 @@ Foureen’s case study is available at `/foureen.html` and linked from Featured 
 
 Landlord (formerly Naija Tycoon) is available at `/landlord.html`. Featured Works now uses its current name, gameplay screenshot, and `https://playlandlord.app` live URL. Screenshot provenance is recorded in `src/assets/landlord/SOURCE.md`.
 
+Akuapp is available at `/akuapp.html` and is the first Featured Work. Its screens come from the seeded demo account; provenance is recorded in `src/assets/akuapp/SOURCE.md`.
 
 ## Breed mobile and light mode
 Breed uses light-mode product captures throughout. Its mobile section includes six owner-supplied screenshots in two groups, with full-proportion frames, captions, and image enlargement. Desktop and 390px mobile layouts were checked. Capture provenance is recorded in `src/assets/breed/SOURCE.md`.
